@@ -26,7 +26,7 @@ const Navigation = () => {
           {/* Close button */}
           <button
             onClick={() => setIsMenuOpen(false)}
-            className="absolute top-4 right-4 text-white p-2"
+            className="mc-button absolute top-4 right-4 text-white p-2"
             aria-label="Close menu"
           >
             <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" className="h-8 w-8">
@@ -59,7 +59,7 @@ const Navigation = () => {
             <span className="font-medium text-sm">Menu</span>
             <button
               onClick={() => setIsMenuOpen(!isMenuOpen)}
-              className="text-white p-1"
+              className="mc-button text-white p-1"
               aria-label="Toggle menu"
             >
               {/* Hamburger Icon */}

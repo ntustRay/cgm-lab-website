@@ -44,7 +44,7 @@ export default function Home() {
             <div className="mt-4 text-right">
               <button
                 onClick={() => setShowAllAwards(!showAllAwards)}
-                className="text-blue-600 hover:text-blue-800"
+                className="mc-button text-blue-600 hover:text-blue-800"
               >
                 {showAllAwards ? "顯示較少獎項 ↑" : "查看更多獎項 ↓"}
               </button>
@@ -65,7 +65,7 @@ export default function Home() {
             <div className="mt-4 text-right">
               <button
                 onClick={() => setShowAllEvents(!showAllEvents)}
-                className="text-blue-600 hover:text-blue-800"
+                className="mc-button text-blue-600 hover:text-blue-800"
               >
                 {showAllEvents ? "顯示較少活動 ↑" : "查看更多活動 ↓"}
               </button>
@@ -89,7 +89,7 @@ export default function Home() {
             <div className="mt-4 text-right">
               <button
                 onClick={() => setShowAllNews(!showAllNews)}
-                className="text-blue-600 hover:text-blue-800"
+                className="mc-button text-blue-600 hover:text-blue-800"
               >
                 {showAllNews ? "顯示較少新聞 ↑" : "查看更多新聞 ↓"}
               </button>

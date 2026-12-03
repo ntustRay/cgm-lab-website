@@ -93,7 +93,7 @@ export default function SeminarSchedulePage() {
 
           <div className="absolute right-0 bottom-[-32px] text-lg font-medium">
             <button
-              className="hover:underline disabled:opacity-50 disabled:no-underline"
+              className="mc-button hover:underline disabled:opacity-50 disabled:no-underline"
               onClick={() => setCurrentYearIndex((i) => Math.min(years.length - 1, i + 1))}
               disabled={currentYearIndex === years.length - 1}
             >
@@ -101,7 +101,7 @@ export default function SeminarSchedulePage() {
             </button>
             <span className="mx-2">|</span>
             <button
-              className="hover:underline disabled:opacity-50 disabled:no-underline"
+              className="mc-button hover:underline disabled:opacity-50 disabled:no-underline"
               onClick={() => setCurrentYearIndex((i) => Math.max(0, i - 1))}
               disabled={currentYearIndex === 0}
             >

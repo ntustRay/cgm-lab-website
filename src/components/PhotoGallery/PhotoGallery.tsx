@@ -113,7 +113,7 @@ export default function PhotoGallery({albums}: PhotoGalleryProps) {
                 </Dialog.Title>
                 <button
                   type="button"
-                  className="rounded-md text-gray-400 hover:text-gray-500 focus:outline-none"
+                  className="mc-button rounded-md text-gray-400 hover:text-gray-500 focus:outline-none"
                   onClick={() => setSelectedAlbum(null)}
                 >
                   <XMarkIcon className="h-5 w-5 sm:h-6 sm:w-6" />
@@ -167,14 +167,14 @@ export default function PhotoGallery({albums}: PhotoGalleryProps) {
                 {/* Close button repositioned to overlay on the photo area */}
                 <button
                   type="button"
-                  className="absolute top-2 right-2 z-20 bg-black/40 p-1.5 rounded-[10px] text-white hover:bg-black/60 focus:outline-none cursor-pointer transition-colors"
+                  className="mc-button absolute top-2 right-2 z-20 bg-black/40 p-1.5 rounded-[10px] text-white hover:bg-black/60 focus:outline-none cursor-pointer transition-colors"
                   onClick={() => setSelectedPhotoIndex(null)}
                 >
                   <XMarkIcon className="h-5 w-5 sm:h-6 sm:w-6" />
                 </button>
                 {/* Navigation Buttons (Absolutely Positioned) */}
                 <button
-                  className="absolute left-0 top-1/2 transform -translate-y-1/2 bg-black/30 p-1 sm:p-2 rounded-[10px] text-white hover:bg-black/50 transition cursor-pointer"
+                  className="mc-button absolute left-0 top-1/2 transform -translate-y-1/2 bg-black/30 p-1 sm:p-2 rounded-[10px] text-white hover:bg-black/50 transition cursor-pointer"
                   onClick={handlePrevious}
                   aria-label="Previous photo"
                 >
@@ -182,7 +182,7 @@ export default function PhotoGallery({albums}: PhotoGalleryProps) {
                 </button>
 
                 <button
-                  className="absolute right-0 top-1/2 transform -translate-y-1/2 bg-black/30 p-1 sm:p-2 rounded-[10px] text-white hover:bg-black/50 transition"
+                  className="mc-button absolute right-0 top-1/2 transform -translate-y-1/2 bg-black/30 p-1 sm:p-2 rounded-[10px] text-white hover:bg-black/50 transition"
                   onClick={handleNext}
                   aria-label="Next photo"
                 >
@@ -194,7 +194,7 @@ export default function PhotoGallery({albums}: PhotoGalleryProps) {
               <div className="flex justify-between items-center w-full max-w-5xl mt-2 sm:mt-4 px-2">
                 {!isMobile && (
                   <button
-                    className="bg-white/20 py-1 px-3 rounded-full text-white hover:bg-white/30 transition text-xs sm:text-sm"
+                    className="mc-button bg-white/20 py-1 px-3 rounded-full text-white hover:bg-white/30 transition text-xs sm:text-sm"
                     onClick={handlePrevious}
                   >
                     Previous
@@ -207,7 +207,7 @@ export default function PhotoGallery({albums}: PhotoGalleryProps) {
 
                 {!isMobile && (
                   <button
-                    className="bg-white/20 py-1 px-3 rounded-full text-white hover:bg-white/30 transition text-xs sm:text-sm"
+                    className="mc-button bg-white/20 py-1 px-3 rounded-full text-white hover:bg-white/30 transition text-xs sm:text-sm"
                     onClick={handleNext}
                   >
                     Next
